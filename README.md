@@ -398,3 +398,10 @@ For the Vivado system integration in the hls4ml project, we can replace the FIFO
 14. AMD Xilinx, **"Vitis Unified Software Development Platform Documentation (UG1393),"** 2023. [Docs](https://docs.amd.com/v/u/en-US/ug1393-vitis-application-acceleration)
 
 15. AMD Xilinx, **"Vitis Tutorials Repository (v2023.1)."** [GitHub](https://github.com/Xilinx/Vitis-Tutorials/tree/2023.1)
+
+
+---
+
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-bhary)
